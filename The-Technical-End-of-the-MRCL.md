@@ -1,0 +1,1 @@
+Rai successfully install four leaders loyal to them into the Executive Council, reforming the government into the Imperial Meritocratic Republic of Exus(IMRE). It mirrors the MRCL in policy but creates a dictatorial position for the aging captain of the warship, giving him veto power over the Executive Council. The matter of succession is left unaddressed.
