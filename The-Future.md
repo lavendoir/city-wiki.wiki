@@ -1,0 +1,1 @@
+After an indeterminate amount of time, the last of those still in stasis from the colonies are released. Like children again, they are finally free of the turmoil of their times among a humanity that seems to have mastered its darkest impulses and embraced genuine altruism, long past the days of the IMRE. 
